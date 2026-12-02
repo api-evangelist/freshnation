@@ -64,17 +64,13 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Freshnation is a company surfaced via the API Evangelist harvest backlog (source: secondary-market) and added to the network as a stub for full-pipeline profiling.
+Freshnation provides a platform that connects consumers with local grocery stores and farms, offering fresh produce delivery and pickup services. The company focuses on sustainability, supporting local agriculture, and reducing food waste through efficient logistics and real-time inventory management. Freshnation’s technology enables users to browse available products, schedule deliveries, and track orders via a mobile-friendly interface, aiming to improve access to healthy food options.
 
-**Areas:** Company
+**Areas:** Education · Broadcast Training · STEM · After‑school Programs · Youth Programs · Teacher Training · Video Production
 
 ## Freshnation on APIs.io
 
 Everything profiled for Freshnation is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/freshnation/](https://apis.io/providers/freshnation/)** — or go straight to one of the APIs or properties below.
-
-### APIs (1)
-
-- [Freshnation API](https://apis.io/apis/freshnation/freshnation-api/) — Freshnation offers educational classes and programs; no software API is provided.
 
 ### Published properties
 
@@ -91,19 +87,21 @@ Authentication, trust centre, and vulnerability disclosure.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://freshnation.net/)
+- [Blog](https://freshnation.net/blog/)
+- [Terms of service](https://freshnation.net/terms/)
 
 ## API Evangelist rating
 
-**Kin Score 1.3** — minimal · rubric 0.30.0 · scored 2026-12-02
+**Kin Score 5.0** — minimal · rubric 0.30.0 · scored 2026-12-02
 
 | Facet | Score |
 |---|---|
-| Discoverability | 35.7 |
+| Discoverability | 50.0 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
 | Operational transparency | 0.0 |
-| Developer ergonomics | 0.0 |
-| Access clarity | 0.0 |
+| Developer ergonomics | 2.4 |
+| Access clarity | 8.5 |
 
 **Agent readiness 3.0** — human-only
 
@@ -136,7 +134,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Markdown Negotiation | na |
 | Unattended Agent Grants | na |
 
-**Regulatory alignment 0.0** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 3.9** — Education & Research
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/freshnation/](https://apis.io/providers/freshnation/).
 
